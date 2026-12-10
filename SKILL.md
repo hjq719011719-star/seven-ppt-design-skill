@@ -1,9 +1,9 @@
 ---
-name: xiaoqi-ppt-skill
+name: seven-ppt-design-skill
 description: 根据教案、提案、数据或现有 PPTX 制作和修改可编辑的 PowerPoint。适用于课程课件、项目复盘、科技发布、体育营销、活动提案和农业规划。支持按用途选版、用同一页内容做样张、沿用指定模板和逐页验收。
 ---
 
-# 小七老师的 PPT Skill
+# seven PPT design skill
 
 默认交付可编辑的 16:9 `.pptx`。已有文件的定点修改沿用其尺寸、顺序和版式，另存一份。在创建前区分素材来源、风格参考和必须复用的模板。
 

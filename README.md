@@ -1,4 +1,4 @@
-# 小七老师的 PPT Skill
+# seven PPT design skill
 
 把教案、方案草稿、数据或现有 PPT 变成一份可继续改字、换图、更新数据的 PowerPoint。先按场景选版，再用一页样张确定方向。
 
@@ -44,7 +44,7 @@
 
 > 请读取这个项目的 SKILL.md。用「深蓝经纬」把我接下来上传的项目材料做成可编辑的 16:9 PPT。听众是项目组和负责人。先给一页样张，保留数据口径与来源，最后另存 PPTX。
 
-要在不同 Codex 项目里复用，可以把完整的 `xiaoqi-ppt-skill` 目录放进 `~/.agents/skills/`，在提示中用 `$xiaoqi-ppt-skill` 调用。也可把它放进特定项目的 `.agents/skills/`。其他可读取本地文件的 Agent 可从 `SKILL.md` 开始。参见 [Codex Skills 文档](https://learn.chatgpt.com/docs/build-skills)。
+要在不同 Codex 项目里复用，可以把完整的 `seven-ppt-design-skill` 目录放进 `~/.agents/skills/`，在提示中用 `$seven-ppt-design-skill` 调用。也可把它放进特定项目的 `.agents/skills/`。其他可读取本地文件的 Agent 可从 `SKILL.md` 开始。参见 [Codex Skills 文档](https://learn.chatgpt.com/docs/build-skills)。
 
 从零基础实操课开始，可以复制 [第一条试用指令](examples/first-deck.md)。
 
@@ -63,7 +63,7 @@ python3 scripts/pptx_seed.py inspect output/第一份课件.pptx
 ## 仓库结构
 
 ```text
-xiaoqi-ppt-skill/
+seven-ppt-design-skill/
 ├── SKILL.md              Agent 的选版、制作和验收入口
 ├── references/           模板索引和场景流程
 ├── assets/               5 套原创可编辑样张
