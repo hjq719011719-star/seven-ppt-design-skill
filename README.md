@@ -2,8 +2,6 @@
 
 把教案、方案草稿、数据或现有 PPT 变成一份可继续改字、换图、更新数据的 PowerPoint。先按场景选版，再用一页样张确定方向。
 
-![五套模板的原创页面预览](previews/gallery.png)
-
 ## 选一套开始
 
 | 模板 | 常用场景 | 下载可编辑样张 |
@@ -15,6 +13,30 @@
 | 绿野新境 | 农业规划、产业方案、阶段目标 | [PowerPoint](assets/field-notes.pptx) |
 
 每套公开样张包含 16:9 封面和一页内容页。两页均为可编辑文本与形状。模板索引也列出可据此扩展的页面。已有自己的完整模板时，可以提供路径，让 Skill 保留其中的版式。详见 [模板复用](references/workflow.md#使用自己的模板)。
+
+## 模板预览
+
+按参考文档中的顺序展示，每套各 4 张。
+
+### 深蓝经纬
+
+![深蓝经纬的四页版式预览](previews/blue-meridians.webp)
+
+### 红黑序曲
+
+![红黑序曲的四页版式预览](previews/red-overture.webp)
+
+### 紫幕未来
+
+![紫幕未来的四页版式预览](previews/future-stage.webp)
+
+### 赛场回响
+
+![赛场回响的四页版式预览](previews/sport-echo.webp)
+
+### 绿野新境
+
+![绿野新境的四页版式预览](previews/field-notes.webp)
 
 ## 第一次怎么用
 
@@ -45,9 +67,9 @@ xiaoqi-ppt-skill/
 ├── SKILL.md              Agent 的选版、制作和验收入口
 ├── references/           模板索引和场景流程
 ├── assets/               5 套原创可编辑样张
-├── previews/             样张预览
+├── previews/             五套参考模板的预览图
 ├── examples/             首次调用及示例输入
 └── scripts/              模板查询和文本字段填充
 ```
 
-工作流和仓库原创样张采用 [MIT 许可证](LICENSE)。导入的外部 PPT、照片、字体和品牌素材遵循各自的许可。上手说明的组织方式和「先看样张再选风格」流程参考了 [Frontend Slides](https://github.com/zarazhangrui/frontend-slides)。
+工作流和仓库原创样张采用 [MIT 许可证](LICENSE)。参考模板的预览图与导入的外部 PPT、照片、字体和品牌素材遵循各自的许可。上手说明的组织方式和「先看样张再选风格」流程参考了 [Frontend Slides](https://github.com/zarazhangrui/frontend-slides)。
