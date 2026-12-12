@@ -38,6 +38,10 @@
 
 ![绿野新境的四页版式预览](previews/field-notes.webp)
 
+## 让数据和进度一眼可读
+
+先确认这一页要说明的关系，再选择大号指标、并排对照或时间轴。改版时保留数据口径，把两版放在一起检查视觉主次和可编辑性。[查看视觉表达规则](references/workflow.md#视觉表达与校对)
+
 ## 第一次怎么用
 
 从 GitHub 仓库下载 ZIP 或克隆，然后解压。最短路径是在 Codex 中打开这个目录，发给 Agent：
@@ -72,4 +76,4 @@ seven-ppt-design-skill/
 └── scripts/              模板查询和文本字段填充
 ```
 
-工作流和仓库原创样张采用 [MIT 许可证](LICENSE)。参考模板的预览图与导入的外部 PPT、照片、字体和品牌素材遵循各自的许可。上手说明的组织方式和「先看样张再选风格」流程参考了 [Frontend Slides](https://github.com/zarazhangrui/frontend-slides)。
+工作流和仓库原创样张采用 [MIT 许可证](LICENSE)。参考模板的预览图与导入的外部 PPT、照片、字体和品牌素材遵循各自的许可。上手说明的组织方式和「先看样张再选风格」流程参考了 [Frontend Slides](https://github.com/zarazhangrui/frontend-slides)。样张方向对比、参照拆解和逐页设计检查参考了 [Huashu Design](https://github.com/alchaincyf/huashu-design)。
